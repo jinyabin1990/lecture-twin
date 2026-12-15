@@ -1,0 +1,56 @@
+{
+  "theme": {
+    "primary": "16324F",
+    "accent": "C8A15A",
+    "muted": "6B7B8C",
+    "bg": "FFFFFF",
+    "dark": "12222E",
+    "font": "PingFang SC"
+  },
+  "footer": "单位名称 · 2026",
+  "slides": [
+    {
+      "layout": "cover",
+      "title": "标题第一行\n标题第二行",
+      "subtitle": "一句话说明这份报告解决什么问题",
+      "meta": "汇报人 / 日期"
+    },
+    {
+      "layout": "section",
+      "index": "01",
+      "title": "章节标题"
+    },
+    {
+      "layout": "bullets",
+      "title": "本页结论式标题",
+      "bullets": [
+        "第一条要点，不超过三十字",
+        {"text": "补充说明放在子级", "level": 1},
+        "第二条要点",
+        "第三条要点"
+      ]
+    },
+    {
+      "layout": "bullets",
+      "title": "带图的要点页",
+      "bullets": ["左侧三条要点", "第二条", "第三条"],
+      "image": "assets/fig1.png"
+    },
+    {
+      "layout": "image",
+      "title": "整页图",
+      "image": "assets/fig2.png",
+      "caption": "图 1 图注"
+    },
+    {
+      "layout": "quote",
+      "text": "一句可以被记住的判断。",
+      "by": "—— 出处"
+    },
+    {
+      "layout": "end",
+      "title": "谢谢",
+      "subtitle": "欢迎提问"
+    }
+  ]
+}
