@@ -50,6 +50,8 @@ lecture-twin/
 │   ├── script-writing.md         # 讲稿写作规范（语速、字数、范例）
 │   └── pptx-audio.md             # 嵌入原理、兼容性矩阵与排障清单
 └── assets/
+    ├── icon.svg                  # 技能图标（矢量版）
+    ├── icon.png                  # 512×512 图标（商店上架用）
     └── outline.example.json      # 大纲格式示例
 ```
 
