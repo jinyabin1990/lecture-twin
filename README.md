@@ -1,3 +1,5 @@
+**中文** · [English](README.en.md)
+
 # 讲课替身（Lecture Twin）
 
 一个把普通材料变成"能自己讲课的 PPT"的 AI Agent 技能（Skill）。
@@ -43,6 +45,7 @@ python3 scripts/embed_narration.py deck.pptx --audio-dir audio --script script.j
 ```
 lecture-twin/
 ├── SKILL.md                      # 技能主文件：触发条件 + 七步工作流
+├── README.md / README.en.md      # 中英文说明
 ├── scripts/
 │   ├── build_deck.py             # JSON 大纲 → 16:9 本地 pptx
 │   └── embed_narration.py        # 旁白嵌入：自动播放 / 自动翻页 / 备注
